@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+#CutBudget
+secrets/
+data/
+logs/
+.terraform/
+*.tfstate
+*.tfstate.*
+dbt_packages/
